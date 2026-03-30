@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "943022424689",
+    "project_id": "integraappcar",
+    "storage_bucket": "integraappcar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943022424689:android:8988f22f3df4c3de0a11d0",
+        "android_client_info": {
+          "package_name": "br.com.vitor.integracoesposmoveis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoaCgA3zMNEwQu2SwtgrGN9ObwQlN3Q00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
